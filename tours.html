@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LOCAL+ · Shopper tours in Sants, Barcelona</title>
-<meta name="description" content="A two-hour walk around Sants with a LOCAL+ shopper, taking in the markets and corner shops where the neighbourhood buys its food, soap and coffee for less than the supermarket.">
+<title data-i18n="tours_title">LOCAL+ · Shopper tours in Sants, Barcelona</title>
+<meta name="description" data-i18n-attr="content:tours_desc" content="A two-hour walk around Sants with a LOCAL+ shopper, taking in the markets and corner shops where the neighbourhood buys its food, soap and coffee for less than the supermarket.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -15,15 +15,15 @@
 <!-- HEADER -->
 <header class="site-head pat-grid">
   <div class="nav wrap">
-    <a class="logo display" href="index.html" aria-label="Local+ home">Local+</a>
-    <nav class="links" id="site-links" aria-label="Main">
-      <a href="index.html#box">The box</a>
-      <a href="index.html#how">How it works</a>
-      <a href="tours.html" aria-current="page">Shopper tours</a>
+    <a class="logo display" href="index.html" data-i18n-attr="aria-label:home_label" aria-label="Local+ home">Local+</a>
+    <nav class="links" id="site-links" data-i18n-attr="aria-label:nav_label" aria-label="Main">
+      <a href="index.html#box" data-i18n="nav_box">The box</a>
+      <a href="index.html#how" data-i18n="nav_how">How it works</a>
+      <a href="tours.html" aria-current="page" data-i18n="nav_tours">Shopper tours</a>
     </nav>
     <div class="head-cta">
-      <a class="btn sm hidden" href="#book">Book my spot</a>
-      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-links" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <a class="btn sm hidden" href="#book" data-i18n="head_cta_book">Book my spot</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-links" data-i18n-attr="aria-label:menu_label" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
   </div>
 </header>
@@ -32,20 +32,20 @@
 <section class="hero pat-grid">
   <div class="wrap grid2">
     <div class="hero-copy">
-      <h1 class="display" style="font-size:clamp(68px,8.6vw,136px)">Shop like<br>a local.</h1>
-      <p class="lede">Two hours around Sants with one of our shoppers. We visit the stalls and corner shops where the neighbourhood actually buys its food, soap and coffee, usually for less than the supermarket.</p>
+      <h1 class="display" style="font-size:clamp(68px,8.6vw,136px)" data-i18n="t_h1">Shop like<br>a local.</h1>
+      <p class="lede" data-i18n="t_lede">Two hours around Sants with one of our shoppers. We visit the stalls and corner shops where the neighbourhood actually buys its food, soap and coffee, usually for less than the supermarket.</p>
       <div class="cta-row">
-        <a class="btn" href="#book" data-primary-cta>Book my spot</a>
-        <a class="arrow-link" href="#route">See the route <span aria-hidden="true">↓</span></a>
+        <a class="btn" href="#book" data-primary-cta data-i18n="t_cta">Book my spot</a>
+        <a class="arrow-link" href="#route" data-i18n="t_link">See the route <span aria-hidden="true">↓</span></a>
       </div>
       <ul class="facts">
-        <li>Saturdays, 10:00</li>
-        <li>About 2 hours</li>
-        <li>Up to 6 people</li>
+        <li data-i18n="t_f1">Saturdays, 10:00</li>
+        <li data-i18n="t_f2">About 2 hours</li>
+        <li data-i18n="t_f3">Up to 6 people</li>
         <li>EN · ES · CA</li>
       </ul>
     </div>
-    <div class="frame" role="img" aria-label="Market basket still life"><div class="comp"><div class="sh quilt" style="left:16%;bottom:12%;width:58%;height:34%;background:var(--s4);border-radius:12px 12px 40px 40px"></div><div class="sh " style="left:24%;bottom:42%;width:42%;height:26%;border:12px solid var(--s2);border-bottom:none;border-radius:200px 200px 0 0"></div><div class="sh " style="left:22%;bottom:40%;width:16%;aspect-ratio:1;background:var(--s1);border-radius:50%"></div><div class="sh " style="left:36%;bottom:42%;width:13%;aspect-ratio:1;background:var(--s3);border-radius:50%"></div><div class="sh " style="left:49%;bottom:40%;width:15%;aspect-ratio:1;background:var(--s1);border-radius:50%;filter:brightness(.9)"></div><div class="sh tag" style="right:8%;bottom:56%;transform:rotate(-10deg)">€ LESS<small>than the big shop</small></div></div></div>
+    <div class="frame" role="img" data-i18n-attr="aria-label:img_basket" aria-label="Market basket still life"><div class="comp"><div class="sh quilt" style="left:16%;bottom:12%;width:58%;height:34%;background:var(--s4);border-radius:12px 12px 40px 40px"></div><div class="sh " style="left:24%;bottom:42%;width:42%;height:26%;border:12px solid var(--s2);border-bottom:none;border-radius:200px 200px 0 0"></div><div class="sh " style="left:22%;bottom:40%;width:16%;aspect-ratio:1;background:var(--s1);border-radius:50%"></div><div class="sh " style="left:36%;bottom:42%;width:13%;aspect-ratio:1;background:var(--s3);border-radius:50%"></div><div class="sh " style="left:49%;bottom:40%;width:15%;aspect-ratio:1;background:var(--s1);border-radius:50%;filter:brightness(.9)"></div><div class="sh tag" style="right:8%;bottom:56%;transform:rotate(-10deg)" data-i18n="t_tag">€ LESS<small>than the big shop</small></div></div></div>
   </div>
 </section>
 
@@ -53,13 +53,13 @@
 <section class="cards">
   <div class="wrap">
     <div class="head">
-      <h2 class="display">Why bother?</h2>
-      <p>The supermarket's best-kept secret: you don't need it nearly as much as you think.</p>
+      <h2 class="display" data-i18n="why_h2">Why bother?</h2>
+      <p data-i18n="why_p">The supermarket's best-kept secret: you don't need it nearly as much as you think.</p>
     </div>
     <div class="keep">
-      <div><h3>It's cheaper</h3><p>Buy olive oil by the litre, rice by the kilo and detergent by the refill. You pay for what's inside, not for the brand on the box.</p></div>
-      <div><h3>It's better</h3><p>Picked this week, baked this morning, made a few streets away. Once you've tried it, the plastic-wrapped version is hard to go back to.</p></div>
-      <div><h3>You get to know people</h3><p>Stallholders who'll set something aside for you, tell you what's good today and knock a bit off when you become a regular.</p></div>
+      <div><h3 data-i18n="k1_h">It's cheaper</h3><p data-i18n="k1_p">Buy olive oil by the litre, rice by the kilo and detergent by the refill. You pay for what's inside, not for the brand on the box.</p></div>
+      <div><h3 data-i18n="k2_h">It's better</h3><p data-i18n="k2_p">Picked this week, baked this morning, made a few streets away. Once you've tried it, the plastic-wrapped version is hard to go back to.</p></div>
+      <div><h3 data-i18n="k3_h">You get to know people</h3><p data-i18n="k3_p">Stallholders who'll set something aside for you, tell you what's good today and knock a bit off when you become a regular.</p></div>
     </div>
   </div>
 </section>
@@ -67,13 +67,13 @@
 <!-- ROUTE -->
 <section id="route" class="route pat-grid">
   <div class="wrap">
-    <h2 class="display">The route</h2>
+    <h2 class="display" data-i18n="route_h2">The route</h2>
     <ol class="stops">
-      <li><time>10:00</time><div><h3>Meet at the studio</h3><p>Calle Alcolea 50c. Coffee's on us. Your shopper asks what you usually buy and what you spend, so the morning is built around your shopping list, not ours.</p></div></li>
-      <li><time>10:15</time><div><h3>The market</h3><p>Mercat de Sants, the way regulars use it: which stalls to go to for what, how to tell what's in season (it's the cheap stuff) and how to buy just the amount you need.</p></div></li>
-      <li><time>11:00</time><div><h3>The refill shop</h3><p>Oil, pasta, pulses, nuts and cleaning products by weight. Bring a jar or borrow one of ours. Most people are surprised by the receipt.</p></div></li>
-      <li><time>11:30</time><div><h3>The maker</h3><p>A bakery, workshop or small producer from this month's box. Meet the person behind it and try before you buy.</p></div></li>
-      <li><time>12:00</time><div><h3>Back to base</h3><p>A tasting and your own map of every stop, with what we paid next to what the supermarket charges. It's yours to keep.</p></div></li>
+      <li><time>10:00</time><div><h3 data-i18n="s1_h">Meet at the studio</h3><p data-i18n="s1_p">Calle Alcolea 50c. Coffee's on us. Your shopper asks what you usually buy and what you spend, so the morning is built around your shopping list, not ours.</p></div></li>
+      <li><time>10:15</time><div><h3 data-i18n="s2_h">The market</h3><p data-i18n="s2_p">Mercat de Sants, the way regulars use it: which stalls to go to for what, how to tell what's in season (it's the cheap stuff) and how to buy just the amount you need.</p></div></li>
+      <li><time>11:00</time><div><h3 data-i18n="s3_h">The refill shop</h3><p data-i18n="s3_p">Oil, pasta, pulses, nuts and cleaning products by weight. Bring a jar or borrow one of ours. Most people are surprised by the receipt.</p></div></li>
+      <li><time>11:30</time><div><h3 data-i18n="s4_h">The maker</h3><p data-i18n="s4_p">A bakery, workshop or small producer from this month's box. Meet the person behind it and try before you buy.</p></div></li>
+      <li><time>12:00</time><div><h3 data-i18n="s5_h">Back to base</h3><p data-i18n="s5_p">A tasting and your own map of every stop, with what we paid next to what the supermarket charges. It's yours to keep.</p></div></li>
     </ol>
   </div>
 </section>
@@ -82,24 +82,24 @@
 <section class="faq">
   <div class="wrap grid2" style="align-items:start">
     <div>
-      <h2 class="display">Good to<br>know</h2>
+      <h2 class="display" data-i18n="faq_h2">Good to<br>know</h2>
     </div>
     <div class="rows">
       <details name="faq">
-        <summary><b>€</b><span>How much is it?</span><span class="ind" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 1v12M1 7h12"/></svg></span></summary>
-        <div class="more"><p>€15 a person, and free for box subscribers. Most people make it back on their first shop.</p></div>
+        <summary><b>€</b><span data-i18n="f1_q">How much is it?</span><span class="ind" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 1v12M1 7h12"/></svg></span></summary>
+        <div class="more"><p data-i18n="f1_a">€15 a person, and free for box subscribers. Most people make it back on their first shop.</p></div>
       </details>
       <details name="faq">
-        <summary><b>?</b><span>Do I need to buy anything?</span><span class="ind" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 1v12M1 7h12"/></svg></span></summary>
-        <div class="more"><p>No. Come with an empty bag or a full shopping list, it's up to you. We don't take a cut from any of the shops.</p></div>
+        <summary><b>?</b><span data-i18n="f2_q">Do I need to buy anything?</span><span class="ind" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 1v12M1 7h12"/></svg></span></summary>
+        <div class="more"><p data-i18n="f2_a">No. Come with an empty bag or a full shopping list, it's up to you. We don't take a cut from any of the shops.</p></div>
       </details>
       <details name="faq">
-        <summary><b>↔</b><span>How far do we walk?</span><span class="ind" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 1v12M1 7h12"/></svg></span></summary>
-        <div class="more"><p>About 2 km on flat pavement, with stops. Let us know if you need step-free access and we'll plan around it.</p></div>
+        <summary><b>↔</b><span data-i18n="f3_q">How far do we walk?</span><span class="ind" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 1v12M1 7h12"/></svg></span></summary>
+        <div class="more"><p data-i18n="f3_a">About 2 km on flat pavement, with stops. Let us know if you need step-free access and we'll plan around it.</p></div>
       </details>
       <details name="faq">
-        <summary><b>☂</b><span>What if it rains?</span><span class="ind" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 1v12M1 7h12"/></svg></span></summary>
-        <div class="more"><p>The markets are covered, so we go anyway. If you'd rather not, move your spot to another Saturday for free.</p></div>
+        <summary><b>☂</b><span data-i18n="f4_q">What if it rains?</span><span class="ind" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 1v12M1 7h12"/></svg></span></summary>
+        <div class="more"><p data-i18n="f4_a">The markets are covered, so we go anyway. If you'd rather not, move your spot to another Saturday for free.</p></div>
       </details>
     </div>
   </div>
@@ -109,49 +109,49 @@
 <section id="book" class="join pat-grid" data-form-section>
   <div class="wrap grid2">
     <div>
-      <h2 class="display">Save your<br>Saturday.</h2>
-      <p class="sub">Pick a date and we'll confirm by email. No payment now.</p>
-      <div class="frame" role="img" aria-label="Product still life"><div class="comp"><div class="sh " style="left:40%;bottom:12%;width:36%;height:68%;background:var(--s2);border-radius:400px 400px 10px 10px"></div><div class="sh " style="left:12%;bottom:12%;width:36%;height:40%;background:var(--s1);border-radius:18px"></div><div class="sh " style="right:6%;bottom:12%;width:15%;aspect-ratio:1;background:var(--s3);border-radius:50%"></div></div></div>
+      <h2 class="display" data-i18n="book_h2">Save your<br>Saturday.</h2>
+      <p class="sub" data-i18n="book_sub">Pick a date and we'll confirm by email. No payment now.</p>
+      <div class="frame" role="img" data-i18n-attr="aria-label:img_still" aria-label="Product still life"><div class="comp"><div class="sh " style="left:40%;bottom:12%;width:36%;height:68%;background:var(--s2);border-radius:400px 400px 10px 10px"></div><div class="sh " style="left:12%;bottom:12%;width:36%;height:40%;background:var(--s1);border-radius:18px"></div><div class="sh " style="right:6%;bottom:12%;width:15%;aspect-ratio:1;background:var(--s3);border-radius:50%"></div></div></div>
     </div>
-    <form data-toast="Sent! We'll confirm your tour by email.">
+    <form data-toast="Sent! We'll confirm your tour by email." data-i18n-attr="data-toast:toast_book">
       <div class="fields">
         <div class="two-col">
-          <label><span class="q">Your name</span><input class="input" type="text" name="name" autocomplete="given-name" required></label>
-          <label><span class="q">Email</span><input class="input" type="email" name="email" placeholder="you@email.com" autocomplete="email" required></label>
+          <label><span class="q" data-i18n="b_name">Your name</span><input class="input" type="text" name="name" autocomplete="given-name" required></label>
+          <label><span class="q" data-i18n="b_email">Email</span><input class="input" type="email" name="email" placeholder="you@email.com" data-i18n-attr="placeholder:email_ph" autocomplete="email" required></label>
         </div>
         <div class="two-col">
-          <label><span class="q">When suits you?</span>
+          <label><span class="q" data-i18n="b_when">When suits you?</span>
             <select name="when" required>
-              <option value="next">This coming Saturday</option>
-              <option value="after">The Saturday after</option>
-              <option value="flex">I'm flexible</option>
+              <option value="next" data-i18n="b_when1">This coming Saturday</option>
+              <option value="after" data-i18n="b_when2">The Saturday after</option>
+              <option value="flex" data-i18n="b_when3">I'm flexible</option>
             </select>
           </label>
-          <label><span class="q">How many of you?</span>
+          <label><span class="q" data-i18n="b_people">How many of you?</span>
             <select name="people">
               <option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option>
             </select>
           </label>
         </div>
         <fieldset>
-          <legend class="q">Language</legend>
+          <legend class="q" data-i18n="b_lang">Language</legend>
           <div class="scale" style="grid-template-columns:repeat(3,1fr)">
             <label><input type="radio" name="lang" value="en" checked><span>EN</span></label>
             <label><input type="radio" name="lang" value="es"><span>ES</span></label>
             <label><input type="radio" name="lang" value="ca"><span>CA</span></label>
           </div>
         </fieldset>
-        <label><span class="q">Anything on your shopping list we should plan around?</span><textarea name="list" placeholder="Coffee, gluten-free bread, cheaper washing-up liquid…"></textarea></label>
-        <button class="btn block" type="submit">Book my spot</button>
-        <p class="fine">No payment now. Free to move or cancel.</p>
+        <label><span class="q" data-i18n="b_list">Anything on your shopping list we should plan around?</span><textarea name="list" placeholder="Coffee, gluten-free bread, cheaper washing-up liquid…" data-i18n-attr="placeholder:b_list_ph"></textarea></label>
+        <button class="btn block" type="submit" data-i18n="b_submit">Book my spot</button>
+        <p class="fine" data-i18n="b_fine">No payment now. Free to move or cancel.</p>
       </div>
-      <div class="thanks" role="region" aria-label="Booking request sent">
+      <div class="thanks" role="region" data-i18n-attr="aria-label:book_done_label" aria-label="Booking request sent">
         <span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
-        <h3 class="display">See you Saturday.</h3>
-        <p>We'll confirm your date by email. Bring a bag, we'll bring the coffee.</p>
+        <h3 class="display" data-i18n="book_done_h">See you Saturday.</h3>
+        <p data-i18n="book_done_p">We'll confirm your date by email. Bring a bag, we'll bring the coffee.</p>
         <div class="after">
-          <a class="btn ghost sm" href="index.html#join">Build my first box <span aria-hidden="true">→</span></a>
-          <button class="linkish" type="button" data-edit>Change my booking</button>
+          <a class="btn ghost sm" href="index.html#join" data-i18n="book_done_box">Build my first box <span aria-hidden="true">→</span></a>
+          <button class="linkish" type="button" data-edit data-i18n="book_done_edit">Change my booking</button>
         </div>
       </div>
     </form>
@@ -162,14 +162,15 @@
 <footer class="band">
   <div class="wrap">
     <div class="contact" style="padding-top:0">
-      <p class="reach">Reach out for any questions or suggestions.</p>
-      <p><b>Local+ Studio</b><br>Calle Alcolea 50c<br>08014 Barcelona<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Calle+Alcolea+50c+Barcelona" target="_blank" rel="noopener">Get directions</a></p>
-      <p>Tel: your number<br>Email: hello@yourdomain.com<br>Social: @yourhandle</p>
+      <p class="reach" data-i18n="foot_reach">Reach out for any questions or suggestions.</p>
+      <p><b data-i18n="foot_studio">Local+ Studio</b><br>Calle Alcolea 50c<br>08014 Barcelona<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Calle+Alcolea+50c+Barcelona" target="_blank" rel="noopener" data-i18n="foot_dir">Get directions</a></p>
+      <p data-i18n="foot_contact">Tel: your number<br>Email: hello@yourdomain.com<br>Social: @yourhandle</p>
     </div>
-    <h2 class="display huge">See you there!</h2>
+    <h2 class="display huge" data-i18n="foot_huge">See you there!</h2>
   </div>
 </footer>
 
+<script src="i18n.js"></script>
 <script src="site.js"></script>
 </body>
 </html>
