@@ -3,146 +3,56 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LOCAL+ · Original</title>
+<title>LOCAL+ · Local products for less, Barcelona</title>
+<meta name="description" content="A monthly box of things made a short walk from your door in Barcelona, for less than the supermarket charges. Plus shopper tours of the neighbourhood's best-kept stalls.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#F7F4EE;--line:rgba(224,36,94,.11);--ink:#1B1B1B;--accent:#FF4A1C;--cta:#E0245E;--cta-ink:#FFFFFF;--qcol:#E0245E;--tint:rgba(224,36,94,.09);--g1:#FF8A1F;--g2:#FFC53A;--floor:#FFD54A;--s1:#FF5A1F;--s2:#1F3FE0;--s3:#2E5BFF;--s4:#F2358D;--tagbg:#F7F4EE;--band:#FF4A1C;--band-ink:#1B1B1B;--huge:#F7F4EE;--r:28px;--ir:10px;--btnr:999px;--bw:0px;--edge:transparent}
-
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:'Jost',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--bg);color:var(--ink);font-size:18px;line-height:1.5;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(20px,4vw,40px)}
-.pat-grid{background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:44px 44px}
-.pat-dots{background-image:radial-gradient(var(--line) 2px,transparent 2.5px);background-size:26px 26px}
-.display{font-family:'Anton',Impact,'Arial Narrow',sans-serif;font-weight:400;text-transform:uppercase;line-height:.9;color:var(--accent);letter-spacing:.005em}
-.btn{display:inline-flex;align-items:center;justify-content:center;font-family:inherit;font-weight:600;text-transform:uppercase;letter-spacing:.07em;background:var(--cta);color:var(--cta-ink);padding:18px 42px;border-radius:var(--btnr);border:var(--bw) solid var(--edge);font-size:17px;cursor:pointer;transition:transform .15s ease,filter .15s ease}
-.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
-.btn.sm{padding:11px 22px;font-size:13px}
-.btn.block{width:100%}
-
-/* nav + hero */
-.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:26px;padding-bottom:26px}
-.logo{font-size:34px;line-height:1}
-.links{display:flex;gap:30px;font-weight:500;font-size:16px}
-.links a:hover{color:var(--accent)}
-.hero{padding-bottom:clamp(56px,8vw,110px)}
-.grid2{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(28px,5vw,72px);align-items:center}
-.rev .hero-copy{order:2}
-.hero h1{font-size:clamp(88px,13vw,200px)}
-.lede{font-size:clamp(19px,1.9vw,25px);max-width:28ch;margin:30px 0 38px;line-height:1.45}
-.hero .frame{aspect-ratio:1/1.02}
-
-/* image frames */
-.frame{position:relative;overflow:hidden;border-radius:var(--r);background:linear-gradient(165deg,var(--g1),var(--g2));border:var(--bw) solid var(--edge)}
-.frame::after{content:'';position:absolute;left:0;right:0;bottom:0;height:30%;background:var(--floor)}
-.comp{position:absolute;inset:0;z-index:1;filter:drop-shadow(0 16px 16px rgba(0,0,0,.2))}
-.sh{position:absolute}
-.quilt{background-image:repeating-linear-gradient(45deg,rgba(0,0,0,.1) 0 2px,transparent 2px 30px),repeating-linear-gradient(-45deg,rgba(0,0,0,.1) 0 2px,transparent 2px 30px)}
-.tag{background:var(--tagbg);color:#1B1B1B;font-family:'Anton',Impact,sans-serif;font-size:clamp(14px,1.7vw,24px);letter-spacing:.06em;padding:10px 18px 9px;border-radius:4px;outline:1.5px solid #1B1B1B;outline-offset:-6px;line-height:1;text-align:center}
-.tag small{display:block;font-family:'Jost',sans-serif;font-size:.42em;letter-spacing:.08em;margin-top:4px;text-transform:uppercase}
-
-/* form */
-.join{padding:clamp(56px,8vw,110px) 0}
-.join h2{font-size:clamp(68px,9vw,140px)}
-.join .sub{font-size:20px;margin:20px 0 34px;max-width:30ch}
-.join .frame{aspect-ratio:16/11}
-.join .grid2{align-items:start}
-form{display:flex;flex-direction:column;gap:30px}
-.q{display:block;font-weight:600;color:var(--qcol);font-size:19px;margin-bottom:12px;line-height:1.3}
-.q small{display:block;font-weight:400;opacity:.8;font-size:15px;margin-top:2px}
-fieldset{border:0}
-.scale{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
-.scale label,.checks label{position:relative}
-.scale input,.checks input{position:absolute;opacity:0;pointer-events:none}
-.scale span{display:grid;place-items:center;height:60px;border-radius:var(--ir);background:var(--tint);font-weight:600;font-size:20px;color:var(--qcol);cursor:pointer;transition:.15s;border:var(--bw) solid var(--edge)}
-.scale input:checked+span{background:var(--cta);color:var(--cta-ink)}
-.scale input:focus-visible+span,.checks input:focus-visible+span{outline:3px solid var(--accent);outline-offset:2px}
-.checks{display:grid;gap:10px}
-.checks span{display:flex;align-items:center;gap:14px;padding:17px 18px;border-radius:var(--ir);background:var(--tint);cursor:pointer;font-weight:500;border:var(--bw) solid var(--edge);transition:.15s}
-.checks span::before{content:'';width:20px;height:20px;border-radius:5px;border:2px solid var(--qcol);flex:none;transition:.15s}
-.checks input:checked+span::before{background:var(--qcol);box-shadow:inset 0 0 0 3px var(--bg)}
-textarea{width:100%;min-height:120px;border-radius:var(--ir);border:2px solid var(--qcol);background:transparent;color:var(--ink);padding:14px 16px;font:inherit;resize:vertical}
-textarea:focus{outline:3px solid var(--accent);outline-offset:2px}
-.fine{font-size:13px;opacity:.65;text-align:center;margin-top:-16px}
-.thanks{display:none}
-.thanks h3{font-size:clamp(56px,7vw,96px)}
-.thanks p{font-size:20px;margin-top:14px}
-form.sent .fields{display:none}
-form.sent .thanks{display:block}
-.fields{display:flex;flex-direction:column;gap:30px}
-
-/* cards */
-.cards{padding:clamp(40px,6vw,80px) 0}
-.cards h2{font-size:clamp(52px,6.5vw,96px);margin-bottom:clamp(28px,4vw,48px)}
-.three{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,3vw,40px);align-items:start}
-.three article:nth-child(2){margin-top:64px}
-.three p{font-size:19px;margin-bottom:18px;max-width:24ch;line-height:1.35;min-height:2.7em}
-.three b{font-weight:700}
-.three .frame{aspect-ratio:1/1.05}
-
-/* what to expect */
-.expect{padding:clamp(56px,8vw,110px) 0}
-.expect h2{font-size:clamp(76px,10vw,160px)}
-.intro{font-size:22px;margin:26px 0 14px}
-.rows{list-style:none}
-.rows li{display:grid;grid-template-columns:90px 1fr;align-items:center;padding:22px 0;border-bottom:1.5px solid var(--ink);font-size:20px}
-.rows li:last-child{border-bottom:0}
-.rows b{font-weight:700}
-.expect .frame{aspect-ratio:4/5}
-
-/* band + footer */
-.band{background:var(--band);color:var(--band-ink);padding:clamp(40px,6vw,80px) 0 clamp(24px,3vw,40px)}
-.band .frame{aspect-ratio:21/9}
-.contact{display:grid;grid-template-columns:1.1fr 1fr 1.2fr;gap:30px;padding:48px 0 24px;font-size:18px}
-.reach{font-weight:700;font-size:22px;line-height:1.3;max-width:20ch}
-.contact b{font-weight:700}
-.huge{color:var(--huge);font-size:clamp(60px,13vw,180px);line-height:.88;text-align:center;margin-top:8px}
-
-@media(max-width:860px){
-  .grid2{grid-template-columns:1fr}
-  .rev .hero-copy{order:0}
-  .links{display:none}
-  .three{grid-template-columns:1fr}
-  .three article:nth-child(2){margin-top:0}
-  .contact{grid-template-columns:1fr;gap:18px}
-  .band .frame{aspect-ratio:4/3}
-  .expect .frame{aspect-ratio:4/3}
-  .rows li{grid-template-columns:64px 1fr;font-size:18px}
-}
-
-</style>
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
+<!-- HEADER -->
+<header class="site-head pat-grid">
+  <div class="nav wrap">
+    <a class="logo display" href="index.html" aria-label="Local+ home">Local+</a>
+    <nav class="links" id="site-links" aria-label="Main">
+      <a href="#box">The box</a>
+      <a href="#how">How it works</a>
+      <a href="tours.html">Shopper tours <span class="new">New</span></a>
+    </nav>
+    <div class="head-cta">
+      <a class="btn sm hidden" href="#join">Build my box</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-links" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+
 <!-- HERO -->
 <section class="hero pat-grid">
-  <header class="nav wrap">
-    <a class="logo display" href="#">Local+</a>
-    <nav class="links"><a href="#box">The box</a><a href="#how">How it works</a><a href="#join">Join</a></nav>
-    <a class="btn sm" href="#join">Count me in</a>
-  </header>
-  <div class="wrap grid2 ">
+  <div class="wrap grid2">
     <div class="hero-copy">
       <h1 class="display">Try me.<br>Local+</h1>
-      <p class="lede">Sample quality products for less through our monthly subscription, and book our personal shopper tour for the crème de la crème.</p>
-      <a class="btn" href="#join">Count me in!</a>
+      <p class="lede">A monthly box of good stuff made a short walk from your door, for less than the supermarket charges. Then let our shoppers show you where to get more.</p>
+      <div class="cta-row">
+        <a class="btn" href="#join" data-primary-cta>Build my first box</a>
+        <a class="arrow-link" href="#box">See what's inside <span aria-hidden="true">↓</span></a>
+      </div>
+      <p class="micro"><span>Free to join</span><span>No payment now</span><span>Skip or cancel anytime</span></p>
     </div>
     <div class="frame" role="img" aria-label="Product still life"><div class="comp"><div class="sh " style="left:14%;bottom:12%;width:44%;height:46%;background:var(--s1);border-radius:22px"></div><div class="sh " style="left:31%;bottom:79%;width:18%;height:12%;border:9px solid var(--s2);border-bottom:none;border-radius:90px 90px 0 0;transform:rotate(-5deg)"></div><div class="sh " style="left:18%;bottom:56%;width:40%;height:26%;background:var(--s2);border-radius:16px;transform:rotate(-5deg)"></div><div class="sh " style="right:9%;bottom:13%;width:33%;aspect-ratio:1;background:var(--s3);border-radius:50%;box-shadow:inset 0 0 0 12px rgba(255,255,255,.16)"></div><div class="sh tag" style="right:15%;bottom:52%;transform:rotate(22deg)">LOCAL+<small>small batch · 70 g</small></div></div></div>
   </div>
 </section>
 
 <!-- FORM -->
-<section id="join" class="join">
+<section id="join" class="join" data-form-section>
   <div class="wrap grid2">
     <div>
       <h2 class="display">It's all<br>about you.</h2>
-      <p class="sub">Your answers help us build your first box.</p>
+      <p class="sub">A few quick taps and we'll build your first box around them.</p>
       <div class="frame" role="img" aria-label="Product still life"><div class="comp"><div class="sh quilt" style="left:18%;bottom:10%;width:46%;height:42%;background:var(--s4);border-radius:14px"></div><div class="sh " style="left:24%;bottom:51%;width:34%;height:34%;background:var(--s2);border-radius:300px 300px 8px 8px"></div><div class="sh " style="right:12%;bottom:12%;width:17%;aspect-ratio:1;background:var(--s1);border-radius:50%"></div></div></div>
     </div>
-    <form onsubmit="event.preventDefault();this.classList.add('sent');">
+    <form data-toast="Sent! Your spot is saved. Check your inbox.">
       <div class="fields">
         <fieldset>
           <legend class="q">How often do you shop local?<small>(1 – Hardly ever · 5 – Every week)</small></legend>
@@ -163,25 +73,46 @@ form.sent .thanks{display:block}
           </div>
         </fieldset>
         <label><span class="q">Got a question for our shoppers? Share it here!</span><textarea name="question"></textarea></label>
-        <button class="btn block" type="submit">Save my spot!</button>
-        <p class="fine">We only use this to build your box.</p>
+        <label><span class="q">Where should we send your box details?</span><input class="input" type="email" name="email" placeholder="you@email.com" autocomplete="email" required></label>
+        <button class="btn block" type="submit">Save my spot</button>
+        <p class="fine">Free to join. No payment now. We'll only email you about your box.</p>
       </div>
-      <div class="thanks">
+      <div class="thanks" role="region" aria-label="Sign-up complete">
+        <span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
         <h3 class="display">You're in.</h3>
         <p>We'll be in touch before your first box goes out.</p>
+        <div class="after">
+          <a class="btn ghost sm" href="tours.html">Book a shopper tour <span aria-hidden="true">→</span></a>
+          <button class="linkish" type="button" data-edit>Change my answers</button>
+        </div>
       </div>
     </form>
   </div>
 </section>
 
-<!-- LIST / CARDS -->
+<!-- IN EVERY BOX -->
 <section id="box" class="cards">
   <div class="wrap">
-    <h2 class="display">In every box</h2>
+    <div class="head">
+      <h2 class="display">In every box</h2>
+      <p>Hand-picked each month by people who shop this neighbourhood every week.</p>
+    </div>
     <div class="three">
-      <article><p><b>Made nearby</b>, by people you can actually go and meet</p><div class="frame" role="img" aria-label="Stacked homeware"><div class="comp"><div class="sh " style="left:35%;bottom:57%;width:30%;aspect-ratio:1;background:var(--s4);border-radius:24%;transform:rotate(9deg)"></div><div class="sh " style="left:30%;bottom:34%;width:32%;aspect-ratio:1;background:var(--s2);border-radius:24%;transform:rotate(-7deg)"></div><div class="sh " style="left:37%;bottom:11%;width:32%;aspect-ratio:1;background:var(--tagbg);border-radius:24%;transform:rotate(4deg)"></div><div class="sh " style="left:7%;bottom:9%;width:25%;aspect-ratio:1;border-radius:50%;border:14px solid var(--s3)"></div></div></div></article>
-      <article><p><b>Built to last</b>: things you won't be replacing next month</p><div class="frame" role="img" aria-label="Bottles and jars"><div class="comp"><div class="sh " style="left:8%;bottom:13%;width:14%;height:36%;background:var(--s1);border-radius:6px"></div><div class="sh " style="left:11.8%;bottom:48%;width:6.3%;height:9%;background:var(--s1);border-radius:4px;filter:brightness(.82)"></div><div class="sh " style="left:26%;bottom:13%;width:16%;height:50%;background:var(--s2);border-radius:6px"></div><div class="sh " style="left:30.4%;bottom:62%;width:7.2%;height:9%;background:var(--s2);border-radius:4px;filter:brightness(.82)"></div><div class="sh " style="left:46%;bottom:13%;width:13%;height:28%;background:var(--s4);border-radius:6px"></div><div class="sh " style="left:49.6%;bottom:40%;width:5.9%;height:9%;background:var(--s4);border-radius:4px;filter:brightness(.82)"></div><div class="sh " style="left:62%;bottom:13%;width:15%;height:42%;background:var(--s3);border-radius:6px"></div><div class="sh " style="left:66.1%;bottom:54%;width:6.8%;height:9%;background:var(--s3);border-radius:4px;filter:brightness(.82)"></div><div class="sh " style="left:80%;bottom:13%;width:12%;height:32%;background:var(--s1);border-radius:6px"></div><div class="sh " style="left:83.3%;bottom:44%;width:5.4%;height:9%;background:var(--s1);border-radius:4px;filter:brightness(.82)"></div><div class="sh " style="left:2%;bottom:8%;width:22%;aspect-ratio:1;border-radius:50%;border:8px dotted var(--s1)"></div></div></div></article>
-      <article><p><b>Priced for real life</b>: less than the shop, no middleman</p><div class="frame" role="img" aria-label="Mugs"><div class="comp"><div class="sh " style="left:50%;bottom:16%;width:17%;height:20%;border:11px solid var(--s1);border-radius:50%"></div><div class="sh " style="left:22%;bottom:12%;width:34%;height:32%;background:var(--s1);border-radius:8px 8px 22px 22px"></div><div class="sh " style="left:66%;bottom:52%;width:17%;height:20%;border:11px solid var(--s2);border-radius:50%;transform:rotate(-14deg)"></div><div class="sh " style="left:38%;bottom:46%;width:34%;height:32%;background:var(--s2);border-radius:8px 8px 22px 22px;transform:rotate(-14deg)"></div></div></div></article>
+      <article class="card">
+        <div class="frame" role="img" aria-label="Stacked homeware"><div class="comp"><div class="sh " style="left:35%;bottom:57%;width:30%;aspect-ratio:1;background:var(--s4);border-radius:24%;transform:rotate(9deg)"></div><div class="sh " style="left:30%;bottom:34%;width:32%;aspect-ratio:1;background:var(--s2);border-radius:24%;transform:rotate(-7deg)"></div><div class="sh " style="left:37%;bottom:11%;width:32%;aspect-ratio:1;background:var(--tagbg);border-radius:24%;transform:rotate(4deg)"></div><div class="sh " style="left:7%;bottom:9%;width:25%;aspect-ratio:1;border-radius:50%;border:14px solid var(--s3)"></div></div></div>
+        <h3>Made nearby</h3>
+        <p>By people you can actually go and meet.</p>
+      </article>
+      <article class="card">
+        <div class="frame" role="img" aria-label="Bottles and jars"><div class="comp"><div class="sh " style="left:8%;bottom:13%;width:14%;height:36%;background:var(--s1);border-radius:6px"></div><div class="sh " style="left:11.8%;bottom:48%;width:6.3%;height:9%;background:var(--s1);border-radius:4px;filter:brightness(.82)"></div><div class="sh " style="left:26%;bottom:13%;width:16%;height:50%;background:var(--s2);border-radius:6px"></div><div class="sh " style="left:30.4%;bottom:62%;width:7.2%;height:9%;background:var(--s2);border-radius:4px;filter:brightness(.82)"></div><div class="sh " style="left:46%;bottom:13%;width:13%;height:28%;background:var(--s4);border-radius:6px"></div><div class="sh " style="left:49.6%;bottom:40%;width:5.9%;height:9%;background:var(--s4);border-radius:4px;filter:brightness(.82)"></div><div class="sh " style="left:62%;bottom:13%;width:15%;height:42%;background:var(--s3);border-radius:6px"></div><div class="sh " style="left:66.1%;bottom:54%;width:6.8%;height:9%;background:var(--s3);border-radius:4px;filter:brightness(.82)"></div><div class="sh " style="left:80%;bottom:13%;width:12%;height:32%;background:var(--s1);border-radius:6px"></div><div class="sh " style="left:83.3%;bottom:44%;width:5.4%;height:9%;background:var(--s1);border-radius:4px;filter:brightness(.82)"></div><div class="sh " style="left:2%;bottom:8%;width:22%;aspect-ratio:1;border-radius:50%;border:8px dotted var(--s1)"></div></div></div>
+        <h3>Built to last</h3>
+        <p>Things you won't be replacing next month.</p>
+      </article>
+      <article class="card">
+        <div class="frame" role="img" aria-label="Mugs"><div class="comp"><div class="sh " style="left:50%;bottom:16%;width:17%;height:20%;border:11px solid var(--s1);border-radius:50%"></div><div class="sh " style="left:22%;bottom:12%;width:34%;height:32%;background:var(--s1);border-radius:8px 8px 22px 22px"></div><div class="sh " style="left:66%;bottom:52%;width:17%;height:20%;border:11px solid var(--s2);border-radius:50%;transform:rotate(-14deg)"></div><div class="sh " style="left:38%;bottom:46%;width:34%;height:32%;background:var(--s2);border-radius:8px 8px 22px 22px;transform:rotate(-14deg)"></div></div></div>
+        <h3>Priced for real life</h3>
+        <p>Less than the shop, because there's no middleman.</p>
+      </article>
     </div>
   </div>
 </section>
@@ -192,12 +123,30 @@ form.sent .thanks{display:block}
     <div>
       <h2 class="display">What to<br>expect</h2>
       <p class="intro">One box a month. Here's how it goes:</p>
-      <ol class="rows">
-        <li><b>01:</b><span>Tell us what you're into</span></li>
-        <li><b>02:</b><span>Your box turns up each month</span></li>
-        <li><b>03:</b><span>Keep the hits, swap the misses</span></li>
-        <li><b>04:</b><span>Book a shopper tour and meet the makers</span></li>
-      </ol>
+      <div class="rows">
+        <details name="expect">
+          <summary><b>01</b><span>Tell us what you're into</span><span class="ind" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 1v12M1 7h12"/></svg></span></summary>
+          <div class="more">
+            <p>A minute and a few taps. Coffee or vermouth, kitchen or bathroom, sweet or savoury, and anything you can't have.</p>
+            <p>We build your box from your answers, not from whatever's left in a warehouse.</p>
+          </div>
+        </details>
+        <details name="expect">
+          <summary><b>02</b><span>Your box turns up each month</span><span class="ind" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 1v12M1 7h12"/></svg></span></summary>
+          <div class="more">
+            <p>Delivered in the first week of the month, or pick it up from the studio on Calle Alcolea and say hola.</p>
+            <p>Every item comes with a card saying who made it, where to buy more and what it costs there. That's usually less than you'd expect.</p>
+          </div>
+        </details>
+        <details name="expect">
+          <summary><b>03</b><span>Keep the hits, swap the misses</span><span class="ind" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 1v12M1 7h12"/></svg></span></summary>
+          <div class="more">
+            <p>Loved the olive oil? We'll point you to the stall that sells it by the litre, for less. Not your thing? Rate it in one tap and it won't come back.</p>
+            <p>Skip a month or cancel whenever. No forms, no phone calls.</p>
+          </div>
+        </details>
+        <a class="row-link" href="tours.html"><b>04</b><span>Book a shopper tour and meet the makers<small>See the tour</small></span><span class="ind" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 7h12M8 2l5 5-5 5"/></svg></span></a>
+      </div>
     </div>
     <div class="frame" role="img" aria-label="Product still life"><div class="comp"><div class="sh " style="left:40%;bottom:12%;width:36%;height:68%;background:var(--s2);border-radius:400px 400px 10px 10px"></div><div class="sh " style="left:12%;bottom:12%;width:36%;height:40%;background:var(--s1);border-radius:18px"></div><div class="sh " style="right:6%;bottom:12%;width:15%;aspect-ratio:1;background:var(--s3);border-radius:50%"></div></div></div>
   </div>
@@ -209,12 +158,13 @@ form.sent .thanks{display:block}
     <div class="frame" role="img" aria-label="Three stools"><div class="comp"><div class="sh " style="left:65%;bottom:6%;width:4%;height:48%;background:var(--s4);filter:brightness(.8);border-radius:4px"></div><div class="sh " style="left:77%;bottom:6%;width:4%;height:48%;background:var(--s4);filter:brightness(.8);border-radius:4px"></div><div class="sh " style="left:90%;bottom:6%;width:4%;height:48%;background:var(--s4);filter:brightness(.8);border-radius:4px"></div><div class="sh " style="left:62%;bottom:47%;width:35%;height:10%;background:var(--s4);filter:brightness(.88);border-radius:0 0 40px 40px"></div><div class="sh " style="left:62%;bottom:52%;width:35%;height:16%;background:var(--s4);border-radius:50%"></div><div class="sh " style="left:40%;bottom:6%;width:4%;height:48%;background:var(--s3);filter:brightness(.8);border-radius:4px"></div><div class="sh " style="left:52%;bottom:6%;width:4%;height:48%;background:var(--s3);filter:brightness(.8);border-radius:4px"></div><div class="sh " style="left:65%;bottom:6%;width:4%;height:48%;background:var(--s3);filter:brightness(.8);border-radius:4px"></div><div class="sh " style="left:37%;bottom:47%;width:35%;height:10%;background:var(--s3);filter:brightness(.88);border-radius:0 0 40px 40px"></div><div class="sh " style="left:37%;bottom:52%;width:35%;height:16%;background:var(--s3);border-radius:50%"></div><div class="sh " style="left:15%;bottom:6%;width:4%;height:48%;background:var(--s1);filter:brightness(.8);border-radius:4px"></div><div class="sh " style="left:27%;bottom:6%;width:4%;height:48%;background:var(--s1);filter:brightness(.8);border-radius:4px"></div><div class="sh " style="left:40%;bottom:6%;width:4%;height:48%;background:var(--s1);filter:brightness(.8);border-radius:4px"></div><div class="sh " style="left:12%;bottom:47%;width:35%;height:10%;background:var(--s1);filter:brightness(.88);border-radius:0 0 40px 40px"></div><div class="sh " style="left:12%;bottom:52%;width:35%;height:16%;background:var(--s1);border-radius:50%"></div></div></div>
     <div class="contact">
       <p class="reach">Reach out for any questions or suggestions.</p>
-      <p><b>Local+ Studio</b><br>Your street address<br>City, postcode</p>
+      <p><b>Local+ Studio</b><br>Calle Alcolea 50c<br>08014 Barcelona<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Calle+Alcolea+50c+Barcelona" target="_blank" rel="noopener">Get directions</a></p>
       <p>Tel: your number<br>Email: hello@yourdomain.com<br>Social: @yourhandle</p>
     </div>
     <h2 class="display huge">See you there!</h2>
   </div>
 </footer>
 
+<script src="site.js"></script>
 </body>
 </html>
