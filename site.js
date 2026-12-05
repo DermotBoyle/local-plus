@@ -66,6 +66,27 @@
   document.querySelectorAll('form[data-toast]').forEach(form => {
     form.addEventListener('submit', e => {
       e.preventDefault();
+      // Order forms hand off to Stripe's hosted checkout (Payment Links).
+      if (form.hasAttribute('data-checkout')) {
+        const plan = (form.querySelector('input[name="plan"]:checked') || {}).value;
+        const link = plan === 'kit' ? form.dataset.linkKit : form.dataset.linkMonthly;
+        if (!link) return;
+        const delivery = (form.querySelector('input[name="delivery"]:checked') || {}).value || 'unspecified';
+        const sub = plan === 'kit' && form.querySelector('input[name="kit_sub"]:checked') ? '-then-monthly' : '';
+        const url = new URL(link);
+        const email = (form.querySelector('input[name="email"]') || {}).value;
+        if (email) url.searchParams.set('prefilled_email', email);
+        url.searchParams.set('client_reference_id', `${plan}-${delivery}${sub}`);
+        if (window.self !== window.top) {
+          // Inside a preview frame: open in a new tab instead of navigating the frame.
+          const a = document.createElement('a');
+          a.href = url.toString(); a.target = '_blank'; a.rel = 'noopener';
+          document.body.appendChild(a); a.click(); a.remove();
+        } else {
+          window.location.assign(url.toString());
+        }
+        return;
+      }
       form.classList.add('sent');
       showToast(form.dataset.toast);
       const thanks = form.querySelector('.thanks');

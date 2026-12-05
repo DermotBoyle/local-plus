@@ -74,7 +74,7 @@
       <p class="sub">A few quick taps and your first box is on its way.</p>
       <div class="frame photo"><img src="assets/kit-contents.jpg" alt="Kit contents: a mini shampoo bar, a spirulina soap and a tin of hibiscus face cream" style="object-position:center" loading="lazy"></div>
     </div>
-    <form data-toast="Thanks! Your order is in. Check your inbox." data-plan="">
+    <form data-toast="Thanks! Your order is in. Check your inbox." data-plan="" data-checkout data-link-monthly="https://buy.stripe.com/9B6dR9clg7Ev9BXeOqaAw0K" data-link-kit="https://buy.stripe.com/6oU14n8505wn9BX9u6aAw0J">
       <div class="fields">
         <fieldset>
           <legend class="q">Pick your plan</legend>
@@ -90,20 +90,10 @@
           <legend class="q">Pick up or shipped?</legend>
           <div class="ship">
             <label><input type="radio" name="delivery" value="pickup" required><span class="pc"><b>Pick it up</b><em>From Carrer de Sant Joaquim, 20, Gràcia.</em></span></label>
-            <label><input type="radio" name="delivery" value="ship"><span class="pc"><b>Shipped to me</b><em>Sent to your door. We'll ask for your address.</em></span></label>
+            <label><input type="radio" name="delivery" value="ship"><span class="pc"><b>Shipped to me</b><em>Sent to your door. You'll add your address when you pay.</em></span></label>
           </div>
           <div class="only-pickup"><a class="map-link" href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x12a4a3cc79ebde05:0x1ecdf113fe5ac96?sa=X&amp;ved=1t:8290&amp;ictx=111" target="_blank" rel="noopener">See the pickup spot on Google ↗</a></div>
-          <div class="addr only-ship">
-            <p class="addr-h">Where should we ship it?</p>
-            <label><span class="q">Full name</span><input class="input" type="text" name="ship_name" autocomplete="name" data-ship-req></label>
-            <label><span class="q">Address</span><input class="input" type="text" name="ship_address" autocomplete="street-address" placeholder="Street, number, floor, door" data-ship-req></label>
-            <div class="two-col">
-              <label><span class="q">Postcode</span><input class="input" type="text" name="ship_postcode" autocomplete="postal-code" inputmode="text" data-ship-req></label>
-              <label><span class="q">City</span><input class="input" type="text" name="ship_city" autocomplete="address-level2" data-ship-req></label>
-            </div>
-            <label><span class="q">Phone <small>(for the courier, optional)</small></span><input class="input" type="tel" name="ship_phone" autocomplete="tel"></label>
-            <label><span class="q">Delivery notes <small>(optional)</small></span><input class="input" type="text" name="ship_notes" placeholder="Doorbell, best time, leave with a neighbour"></label>
-          </div>
+          <p class="note only-ship">You'll enter your delivery address on the secure payment page next.</p>
         </fieldset>
         <p class="note">We choose the products for you. Tell us anything you can't use in the box below.</p>
         <label><span class="q" data-i18n="q_question">Got a question for our shoppers? Share it here!</span><textarea name="question"></textarea></label>
@@ -154,7 +144,7 @@
     <div>
       <h2 class="display" data-i18n="how_h2">What to<br>expect</h2>
       <p class="intro">Pick a plan, then here's how it goes:</p>
-      <div class="rows"><details name="expect"><summary><b>01</b><span>Pick your plan</span><span class="ind" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 1v12M1 7h12"/></svg></span></summary><div class="more"><p>Start the monthly set with a 3-month subscription at €11.50 a month, or try a kit once for €13 and start the subscription later if it suits you.</p><p>Tell us what you can't use and we'll leave it out.</p></div></details><details name="expect"><summary><b>02</b><span>Your box is ready each month</span><span class="ind" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 1v12M1 7h12"/></svg></span></summary><div class="more"><p>Pick it up from Carrer de Sant Joaquim, 20 in Gràcia, or have it shipped to the address you give us.</p><p>Every item comes with a card saying who made it, where to buy more and what it costs there. That's usually less than you'd expect.</p></div></details><details name="expect"><summary><b>03</b><span>Keep the hits, swap the misses</span><span class="ind" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 1v12M1 7h12"/></svg></span></summary><div class="more"><p>Loved the olive oil? We'll point you to the stall that sells it by the litre, for less. Not your thing? Rate it in one tap and it won't come back.</p><p>Your subscription starts with three months. After that, it's up to you.</p></div></details><a class="row-link" href="tours.html"><b>04</b><span data-i18n="e4_t">Book a shopper tour and meet the makers<small>See the tour</small></span><span class="ind" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 7h12M8 2l5 5-5 5"/></svg></span></a></div>
+      <div class="rows"><details name="expect"><summary><b>01</b><span>Pick your plan</span><span class="ind" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 1v12M1 7h12"/></svg></span></summary><div class="more"><p>Start the monthly set with a 3-month subscription at €11.50 a month, or try a kit once for €13 and start the subscription later if it suits you.</p><p>Tell us what you can't use and we'll leave it out.</p></div></details><details name="expect"><summary><b>02</b><span>Your box is ready each month</span><span class="ind" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 1v12M1 7h12"/></svg></span></summary><div class="more"><p>Pick it up from Carrer de Sant Joaquim, 20 in Gràcia, or have it shipped to the address you give when you pay.</p><p>Every item comes with a card saying who made it, where to buy more and what it costs there. That's usually less than you'd expect.</p></div></details><details name="expect"><summary><b>03</b><span>Keep the hits, swap the misses</span><span class="ind" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 1v12M1 7h12"/></svg></span></summary><div class="more"><p>Loved the olive oil? We'll point you to the stall that sells it by the litre, for less. Not your thing? Rate it in one tap and it won't come back.</p><p>Your subscription starts with three months. After that, it's up to you.</p></div></details><a class="row-link" href="tours.html"><b>04</b><span data-i18n="e4_t">Book a shopper tour and meet the makers<small>See the tour</small></span><span class="ind" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 7h12M8 2l5 5-5 5"/></svg></span></a></div>
     </div>
     <div class="frame photo"><img src="assets/kit-hand.jpg" alt="A hand holding the three kit products" style="object-position:center 40%" loading="lazy"></div>
   </div>
