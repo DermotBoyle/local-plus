@@ -124,7 +124,8 @@
   // Copy-to-clipboard for discount codes.
   document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
     const code = btn.parentElement.querySelector('[data-code]').textContent.trim();
-    const done = () => { btn.textContent = 'Copied'; setTimeout(() => (btn.textContent = 'Copy'), 2000); };
+    const label = btn.textContent, copied = btn.dataset.copied || 'Copied';
+    const done = () => { btn.textContent = copied; setTimeout(() => (btn.textContent = label), 2000); };
     if (navigator.clipboard) navigator.clipboard.writeText(code).then(done, done); else done();
   }));
 
