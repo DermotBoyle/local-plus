@@ -1,0 +1,29 @@
+/* LOCAL+ colour schemes. Default (no data-theme) = the original orange / cobalt / pink.
+   Switch by setting <html data-theme="earthy|ocean|bold|wns">. preview.js adds a switcher for reviewing. */
+
+/* 1. Earthy: terracotta, olive, clay, sand */
+[data-theme="earthy"]{--bg:#F4EEE2;--line:rgba(94,107,58,.14);--ink:#2B2118;--accent:#B8532A;--cta:#5E6B3A;--cta-ink:#FFFFFF;--qcol:#6B4A2F;--tint:rgba(94,107,58,.10);--tint-solid:#E9E1CF;--g1:#D9A066;--g2:#E8C98A;--floor:#CFA46A;--s1:#B8532A;--s2:#5E6B3A;--s3:#7A5236;--s4:#D8A047;--tagbg:#F4EEE2;--band:#4A5530;--band-ink:#F4EEE2;--huge:#F4EEE2;--ok:#4C7A2E}
+
+/* 2. Green & blue: leaf, sea, sky */
+[data-theme="ocean"]{--bg:#F1F7F3;--line:rgba(27,102,201,.10);--ink:#12261C;--accent:#1E7A4C;--cta:#1B66C9;--cta-ink:#FFFFFF;--qcol:#1B66C9;--tint:rgba(27,102,201,.09);--tint-solid:#DCEBF3;--g1:#8FD0B0;--g2:#BFE6D2;--floor:#9FD3E6;--s1:#1E7A4C;--s2:#1B66C9;--s3:#38A3A5;--s4:#F2C14E;--tagbg:#F1F7F3;--band:#1E7A4C;--band-ink:#FFFFFF;--huge:#F1F7F3;--ok:#1E7A4C}
+
+/* 3. Bold: the same orange, cobalt and yellow, with the pink swapped for charcoal and navy; squarer corners, heavier outlines */
+[data-theme="bold"]{--bg:#F1EFE9;--line:rgba(20,22,28,.07);--ink:#14161C;--accent:#FF4A1C;--cta:#1F3FE0;--cta-ink:#FFFFFF;--qcol:#1F3FE0;--tint:rgba(31,63,224,.08);--tint-solid:#E2E5F3;--s3:#14161C;--s4:#0B2A6F;--tagbg:#F1EFE9;--band:#14161C;--band-ink:#FFD54A;--huge:#FF4A1C;--r:10px;--ir:6px;--btnr:6px;--bw:2px;--edge:#14161C}
+
+/* Why Not Sustainable: brand green + blue on white, Montserrat / Poppins */
+[data-theme="wns"]{--font-display:'Montserrat','Poppins',system-ui,sans-serif;--font-body:'Poppins',system-ui,-apple-system,'Segoe UI',sans-serif;--dw:800;--dt:none;--bg:#F5F8F6;--line:rgba(32,113,64,.09);--ink:#212121;--accent:#207140;--cta:#1863DC;--cta-ink:#FFFFFF;--qcol:#207140;--tint:rgba(32,113,64,.08);--tint-solid:#E3EEE7;--g1:#BFE0CB;--g2:#DDEFE4;--floor:#C8DBF7;--s1:#207140;--s2:#1863DC;--s3:#5258AC;--s4:#8FBF9F;--tagbg:#FFFFFF;--band:#207140;--band-ink:#FFFFFF;--huge:#FFFFFF;--ok:#207140;--r:20px;--ir:10px;--btnr:999px}
+[data-theme="wns"] body{font-size:17px;line-height:1.6}
+[data-theme="wns"] .display{letter-spacing:-.015em;line-height:1.02}
+[data-theme="wns"] .hero h1{font-size:clamp(46px,6.4vw,92px)}
+[data-theme="wns"] .join h2{font-size:clamp(40px,5.2vw,76px)}
+[data-theme="wns"] .cards h2,[data-theme="wns"] .perks h2,[data-theme="wns"] .impact h2{font-size:clamp(36px,4.6vw,64px)}
+[data-theme="wns"] .expect h2{font-size:clamp(42px,5.6vw,84px)}
+[data-theme="wns"] .route h2{font-size:clamp(38px,5vw,72px)}
+[data-theme="wns"] .faq h2{font-size:clamp(36px,4.4vw,64px)}
+[data-theme="wns"] .thanks h3{font-size:clamp(36px,4.4vw,60px)}
+[data-theme="wns"] .huge{font-size:clamp(40px,8vw,110px);line-height:1}
+[data-theme="wns"] .logo{font-size:24px;letter-spacing:-.02em}
+[data-theme="wns"] .btn,[data-theme="wns"] .links a{letter-spacing:.02em;text-transform:none}
+[data-theme="wns"] .btn{font-weight:600}
+[data-theme="wns"] .tag{font-family:var(--font-display);font-weight:800}
+[data-theme="wns"] .stops time{font-size:24px}

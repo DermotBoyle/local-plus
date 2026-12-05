@@ -4,23 +4,32 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title data-i18n="index_title">LOCAL+ · Local products for less, Barcelona</title>
-<meta name="description" data-i18n-attr="content:index_desc" content="A monthly box of things made a short walk from your door in Barcelona, for less than the supermarket charges. Plus shopper tours of the neighbourhood's best-kept stalls.">
+<meta name="description" content="A monthly box of things made a short walk from your door in Barcelona, for less than the supermarket charges. Plus shopper tours of the neighbourhood's best-kept stalls.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="themes.css">
+<script src="preview.js" data-tools="theme layout"></script>
 </head>
 <body>
+<svg class="sprite" aria-hidden="true" focusable="false"><defs>
+<symbol id="p-deo" viewBox="0 0 100 100"><rect x="36" y="36" width="28" height="56" rx="7" style="fill:var(--s2)"/><rect x="36" y="48" width="28" height="9" style="fill:var(--tagbg)"/><path d="M38 38V24a12 12 0 0 1 24 0v14z" style="fill:var(--s1)"/><rect x="42" y="66" width="16" height="16" rx="3" style="fill:var(--tagbg);opacity:.9"/></symbol>
+<symbol id="p-lotion" viewBox="0 0 100 100"><rect x="28" y="40" width="44" height="52" rx="11" style="fill:var(--s1)"/><rect x="43" y="28" width="14" height="14" style="fill:var(--s2)"/><rect x="34" y="18" width="30" height="11" rx="5" style="fill:var(--s2)"/><rect x="60" y="20" width="14" height="6" rx="3" style="fill:var(--s2)"/><rect x="36" y="56" width="28" height="22" rx="5" style="fill:var(--tagbg);opacity:.92"/><path d="M42 67h16" stroke="currentColor" stroke-width="3" stroke-linecap="round" style="color:var(--s1)"/></symbol>
+<symbol id="p-bag" viewBox="0 0 100 100"><rect x="8" y="36" width="84" height="40" rx="18" style="fill:var(--s4)"/><path d="M20 46h60" stroke="var(--tagbg)" stroke-width="3" stroke-dasharray="5 4" stroke-linecap="round" fill="none"/><circle cx="76" cy="46" r="5" style="fill:var(--tagbg)"/><rect x="14" y="52" width="34" height="14" rx="7" style="fill:var(--tagbg);opacity:.9"/></symbol>
+<symbol id="p-laundry" viewBox="0 0 100 100"><rect x="26" y="34" width="48" height="58" rx="9" style="fill:var(--s3)"/><rect x="23" y="22" width="54" height="14" rx="6" style="fill:var(--s2)"/><rect x="33" y="50" width="34" height="28" rx="6" style="fill:var(--tagbg);opacity:.92"/><path d="M37 61q4-5 8 0t8 0 8 0M37 69q4-5 8 0t8 0 8 0" stroke="var(--s3)" stroke-width="2.6" fill="none" stroke-linecap="round"/></symbol>
+<symbol id="p-shampoo" viewBox="0 0 100 100"><rect x="16" y="42" width="68" height="36" rx="18" style="fill:var(--s2)"/><rect x="24" y="48" width="30" height="8" rx="4" style="fill:var(--tagbg);opacity:.35"/><circle cx="78" cy="30" r="8" fill="none" stroke="var(--s2)" stroke-width="3"/><circle cx="64" cy="22" r="5" fill="none" stroke="var(--s2)" stroke-width="3"/><circle cx="86" cy="46" r="4" fill="none" stroke="var(--s2)" stroke-width="3"/></symbol>
+<symbol id="p-shower" viewBox="0 0 100 100"><rect x="22" y="32" width="56" height="46" rx="14" style="fill:var(--s4)"/><rect x="30" y="40" width="40" height="30" rx="9" fill="none" stroke="var(--tagbg)" stroke-width="3" opacity=".7"/><circle cx="24" cy="24" r="6" fill="none" stroke="var(--s4)" stroke-width="3"/><circle cx="38" cy="16" r="4" fill="none" stroke="var(--s4)" stroke-width="3"/></symbol>
+<symbol id="p-brief" viewBox="0 0 100 100"><path d="M10 36h80l-6 20c-4 12-18 20-34 20S20 68 16 56z" style="fill:var(--s2)"/><rect x="10" y="30" width="80" height="9" rx="4.5" style="fill:var(--s1)"/><path d="M40 70c0-8 4-14 10-14s10 6 10 14" fill="none" stroke="var(--tagbg)" stroke-width="3" opacity=".6"/></symbol>
+<symbol id="p-bikini" viewBox="0 0 100 100"><path d="M8 34h84L70 62c-7 10-33 10-40 0z" style="fill:var(--s3)"/><rect x="8" y="29" width="84" height="8" rx="4" style="fill:var(--s1)"/><path d="M42 66c0-6 3-10 8-10s8 4 8 10" fill="none" stroke="var(--tagbg)" stroke-width="3" opacity=".6"/></symbol>
+<symbol id="p-hi" viewBox="0 0 100 100"><path d="M14 20h72l-2 36c-3 14-17 24-34 24S19 70 16 56z" style="fill:var(--s4)"/><rect x="14" y="15" width="72" height="9" rx="4.5" style="fill:var(--s2)"/><path d="M41 74c0-8 4-13 9-13s9 5 9 13" fill="none" stroke="var(--tagbg)" stroke-width="3" opacity=".6"/></symbol>
+</defs></svg>
 
 <!-- HEADER -->
 <header class="site-head pat-grid">
   <div class="nav wrap">
     <a class="logo display" href="index.html" data-i18n-attr="aria-label:home_label" aria-label="Local+ home">Local+</a>
-    <nav class="links" id="site-links" data-i18n-attr="aria-label:nav_label" aria-label="Main">
-      <a href="#box" data-i18n="nav_box">The box</a>
-      <a href="#how" data-i18n="nav_how">How it works</a>
-      <a href="tours.html" data-i18n="nav_tours_new">Shopper tours <span class="new">New</span></a>
-    </nav>
+    <nav class="links" id="site-links" data-i18n-attr="aria-label:nav_label" aria-label="Main"><a href="#box" data-i18n="nav_box">The box</a><a href="#perks">Deals</a><a href="#how" data-i18n="nav_how">How it works</a><a href="tours.html" data-i18n="nav_tours_new">Shopper tours <span class="new">New</span></a></nav>
     <div class="head-cta">
       <a class="btn sm hidden" href="#join" data-i18n="head_cta_box">Build my box</a>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-links" data-i18n-attr="aria-label:menu_label" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
@@ -28,8 +37,9 @@
   </div>
 </header>
 
+<main class="flow">
 <!-- HERO -->
-<section class="hero pat-grid">
+<section class="hero pat-grid" style="--o:0">
   <div class="wrap grid2">
     <div class="hero-copy">
       <h1 class="display" data-i18n="hero_h1">Try me.<br>Local+</h1>
@@ -44,16 +54,53 @@
   </div>
 </section>
 
+<!-- THIS MONTH'S BOX -->
+<section id="box" class="offer" style="--o:10;--oa:25">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="display">This month's box</h2>
+      <p>A taste of the pre-selected set. Build your own box and you can choose from these, and more.</p>
+    </div>
+    <div class="four"><article><div class="frame" aria-hidden="true"><svg class="pic" viewBox="0 0 100 100"><use href="#p-deo"/></svg></div><h3>Plastic-free deodorant</h3><p>A stick in plastic-free packaging.</p></article><article><div class="frame" aria-hidden="true"><svg class="pic" viewBox="0 0 100 100"><use href="#p-lotion"/></svg></div><h3>Lotion</h3><p>Body lotion from a nearby maker.</p></article><article><div class="frame" aria-hidden="true"><svg class="pic" viewBox="0 0 100 100"><use href="#p-bag"/></svg></div><h3>Small pencil-case bag</h3><p>For pens, make-up or the odd essential.</p></article><article><div class="frame" aria-hidden="true"><svg class="pic" viewBox="0 0 100 100"><use href="#p-laundry"/></svg></div><h3>Plastic-free laundry detergent</h3><p>No plastic jug, no plastic cap.</p></article></div>
+    <p class="valuebar"><span>Made nearby</span><span>Built to last</span><span>Priced for real life</span></p>
+  </div>
+</section>
+
 <!-- FORM -->
-<section id="join" class="join" data-form-section>
+<section id="join" class="join" data-form-section style="--o:20">
   <div class="wrap grid2">
     <div>
-      <h2 class="display" data-i18n="join_h2">It's all<br>about you.</h2>
-      <p class="sub" data-i18n="join_sub">A few quick taps and we'll build your first box around them.</p>
+      <h2 class="display">It's all<br>about you.</h2>
+      <p class="sub">A few quick taps and we'll build your first box around them.</p>
       <div class="frame" role="img" data-i18n-attr="aria-label:img_still" aria-label="Product still life"><div class="comp"><div class="sh quilt" style="left:18%;bottom:10%;width:46%;height:42%;background:var(--s4);border-radius:14px"></div><div class="sh " style="left:24%;bottom:51%;width:34%;height:34%;background:var(--s2);border-radius:300px 300px 8px 8px"></div><div class="sh " style="right:12%;bottom:12%;width:17%;aspect-ratio:1;background:var(--s1);border-radius:50%"></div></div></div>
     </div>
-    <form data-toast="Sent! Your spot is saved. Check your inbox." data-i18n-attr="data-toast:toast_join">
+    <form data-toast="Sent! Your spot is saved. Check your inbox." data-i18n-attr="data-toast:toast_join" data-plan="">
       <div class="fields">
+        <fieldset>
+          <legend class="q">Pick your plan</legend>
+          <div class="plans">
+            <label><input type="radio" name="plan" value="build" required><span class="pc"><b>Build your own box</b><span class="price">€17<small>/ month</small></span><em>Choose exactly what goes in.</em></span></label>
+            <label><input type="radio" name="plan" value="monthly"><span class="pc"><span class="badge">Most popular</span><b>Monthly set</b><span class="price">€11.50<small>/ month</small></span><em>Our pre-selected box, every month.</em></span></label>
+            <label><input type="radio" name="plan" value="seasonal"><span class="pc"><b>Seasonal set</b><span class="price">€17<small>/ every 3 months</small></span><em>A pre-selected set, once a season.</em></span></label>
+            <label><input type="radio" name="plan" value="kit"><span class="pc"><b>Try a kit</b><span class="price">€13<small>one-time</small></span><em>A one-off kit to test us out. No subscription needed.</em></span></label>
+          </div>
+          <div class="sub-opt only-kit">
+            <div class="checks"><label><input type="checkbox" name="kit_sub" value="yes"><span>Then start the monthly set for €11.50 / month</span></label></div>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend class="q">Pick up or shipped?</legend>
+          <div class="ship">
+            <label><input type="radio" name="delivery" value="pickup" required><span class="pc"><b>Pick it up</b><em>From the studio, Calle Alcolea 50c.</em></span></label>
+            <label><input type="radio" name="delivery" value="ship"><span class="pc"><b>Shipped to me</b><em>Sent to your door.</em></span></label>
+          </div>
+          <a class="map-link" href="https://share.google/JGUPacoAhfTLqXsh6" target="_blank" rel="noopener">See the pickup spot on Google ↗</a>
+        </fieldset>
+        <fieldset class="only-build">
+          <legend class="q">What goes in your box?<small>Tap everything you'd like. You can change it later.</small></legend>
+          <div class="picker"><label><input type="checkbox" name="product" value="deo"><span class="pc"><div class="frame" aria-hidden="true"><svg class="pic" viewBox="0 0 100 100"><use href="#p-deo"/></svg></div><b>Plastic-free deodorant</b><em>A stick in plastic-free packaging.</em></span><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></label><label><input type="checkbox" name="product" value="lotion"><span class="pc"><div class="frame" aria-hidden="true"><svg class="pic" viewBox="0 0 100 100"><use href="#p-lotion"/></svg></div><b>Lotion</b><em>Body lotion from a nearby maker.</em></span><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></label><label><input type="checkbox" name="product" value="bag"><span class="pc"><div class="frame" aria-hidden="true"><svg class="pic" viewBox="0 0 100 100"><use href="#p-bag"/></svg></div><b>Small pencil-case bag</b><em>For pens, make-up or the odd essential.</em></span><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></label><label><input type="checkbox" name="product" value="laundry"><span class="pc"><div class="frame" aria-hidden="true"><svg class="pic" viewBox="0 0 100 100"><use href="#p-laundry"/></svg></div><b>Plastic-free laundry detergent</b><em>No plastic jug, no plastic cap.</em></span><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></label><label><input type="checkbox" name="product" value="shampoo"><span class="pc"><div class="frame" aria-hidden="true"><svg class="pic" viewBox="0 0 100 100"><use href="#p-shampoo"/></svg></div><b>Shampoo bar</b><em>Takes the place of bottled shampoo.</em></span><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></label><label><input type="checkbox" name="product" value="shower"><span class="pc"><div class="frame" aria-hidden="true"><svg class="pic" viewBox="0 0 100 100"><use href="#p-shower"/></svg></div><b>Shower gel bar</b><em>Takes the place of bottled shower gel.</em></span><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></label></div>
+        </fieldset>
+        <p class="note only-pre">We choose the products for you. Tell us anything you can't use in the box below.</p>
         <fieldset>
           <legend class="q" data-i18n="q_freq">How often do you shop local?<small>(1 – Hardly ever · 5 – Every week)</small></legend>
           <div class="scale">
@@ -64,16 +111,9 @@
             <label><input type="radio" name="freq" value="5"><span>5</span></label>
           </div>
         </fieldset>
-        <fieldset>
-          <legend class="q" data-i18n="q_box">What should we fill your box with?</legend>
-          <div class="checks">
-            <label><input type="checkbox" name="box" value="food"><span data-i18n="chk_food">Food &amp; drink</span></label>
-            <label><input type="checkbox" name="box" value="home"><span data-i18n="chk_home">Home &amp; body</span></label>
-            <label><input type="checkbox" name="box" value="gifts"><span data-i18n="chk_gifts">Gifts &amp; small makes</span></label>
-          </div>
-        </fieldset>
         <label><span class="q" data-i18n="q_question">Got a question for our shoppers? Share it here!</span><textarea name="question"></textarea></label>
         <label><span class="q" data-i18n="q_email">Where should we send your box details?</span><input class="input" type="email" name="email" placeholder="you@email.com" data-i18n-attr="placeholder:email_ph" autocomplete="email" required></label>
+        <div class="summary" aria-live="polite"><span data-summary>Choose a plan to see your price.</span><span class="tot" data-total hidden></span></div>
         <button class="btn block" type="submit" data-i18n="join_submit">Save my spot</button>
         <p class="fine" data-i18n="join_fine">Free to join. No payment now. We'll only email you about your box.</p>
       </div>
@@ -90,67 +130,42 @@
   </div>
 </section>
 
-<!-- IN EVERY BOX -->
-<section id="box" class="cards">
+<!-- PARTNER DEALS -->
+<section id="perks" class="perks pat-grid" style="--o:30">
   <div class="wrap">
-    <div class="head">
-      <h2 class="display" data-i18n="box_h2">In every box</h2>
-      <p data-i18n="box_p">Hand-picked each month by people who shop this neighbourhood every week.</p>
-    </div>
-    <div class="three">
-      <article class="card">
-        <div class="frame" role="img" data-i18n-attr="aria-label:img_homeware" aria-label="Stacked homeware"><div class="comp"><div class="sh " style="left:35%;bottom:57%;width:30%;aspect-ratio:1;background:var(--s4);border-radius:24%;transform:rotate(9deg)"></div><div class="sh " style="left:30%;bottom:34%;width:32%;aspect-ratio:1;background:var(--s2);border-radius:24%;transform:rotate(-7deg)"></div><div class="sh " style="left:37%;bottom:11%;width:32%;aspect-ratio:1;background:var(--tagbg);border-radius:24%;transform:rotate(4deg)"></div><div class="sh " style="left:7%;bottom:9%;width:25%;aspect-ratio:1;border-radius:50%;border:14px solid var(--s3)"></div></div></div>
-        <h3 data-i18n="c1_h">Made nearby</h3>
-        <p data-i18n="c1_p">By people you can actually go and meet.</p>
-      </article>
-      <article class="card">
-        <div class="frame" role="img" data-i18n-attr="aria-label:img_bottles" aria-label="Bottles and jars"><div class="comp"><div class="sh " style="left:8%;bottom:13%;width:14%;height:36%;background:var(--s1);border-radius:6px"></div><div class="sh " style="left:11.8%;bottom:48%;width:6.3%;height:9%;background:var(--s1);border-radius:4px;filter:brightness(.82)"></div><div class="sh " style="left:26%;bottom:13%;width:16%;height:50%;background:var(--s2);border-radius:6px"></div><div class="sh " style="left:30.4%;bottom:62%;width:7.2%;height:9%;background:var(--s2);border-radius:4px;filter:brightness(.82)"></div><div class="sh " style="left:46%;bottom:13%;width:13%;height:28%;background:var(--s4);border-radius:6px"></div><div class="sh " style="left:49.6%;bottom:40%;width:5.9%;height:9%;background:var(--s4);border-radius:4px;filter:brightness(.82)"></div><div class="sh " style="left:62%;bottom:13%;width:15%;height:42%;background:var(--s3);border-radius:6px"></div><div class="sh " style="left:66.1%;bottom:54%;width:6.8%;height:9%;background:var(--s3);border-radius:4px;filter:brightness(.82)"></div><div class="sh " style="left:80%;bottom:13%;width:12%;height:32%;background:var(--s1);border-radius:6px"></div><div class="sh " style="left:83.3%;bottom:44%;width:5.4%;height:9%;background:var(--s1);border-radius:4px;filter:brightness(.82)"></div><div class="sh " style="left:2%;bottom:8%;width:22%;aspect-ratio:1;border-radius:50%;border:8px dotted var(--s1)"></div></div></div>
-        <h3 data-i18n="c2_h">Built to last</h3>
-        <p data-i18n="c2_p">Things you won't be replacing next month.</p>
-      </article>
-      <article class="card">
-        <div class="frame" role="img" data-i18n-attr="aria-label:img_mugs" aria-label="Mugs"><div class="comp"><div class="sh " style="left:50%;bottom:16%;width:17%;height:20%;border:11px solid var(--s1);border-radius:50%"></div><div class="sh " style="left:22%;bottom:12%;width:34%;height:32%;background:var(--s1);border-radius:8px 8px 22px 22px"></div><div class="sh " style="left:66%;bottom:52%;width:17%;height:20%;border:11px solid var(--s2);border-radius:50%;transform:rotate(-14deg)"></div><div class="sh " style="left:38%;bottom:46%;width:34%;height:32%;background:var(--s2);border-radius:8px 8px 22px 22px;transform:rotate(-14deg)"></div></div></div>
-        <h3 data-i18n="c3_h">Priced for real life</h3>
-        <p data-i18n="c3_p">Less than the shop, because there's no middleman.</p>
-      </article>
+    <h2 class="display">Deals<br>we love.</h2>
+    <p class="sub">Brands we'd happily recommend, with a discount just for our community.</p>
+    <div class="deal">
+      <div>
+        <span class="eyebrow">Period underwear · Relief</span>
+        <h3>Get 15% off</h3>
+        <p>Use code <b>WNS</b> at checkout on relief-wear.com for 15% off period underwear.</p>
+        <div class="code-row">
+          <span class="code"><span data-code>WNS</span><button type="button" data-copy>Copy</button></span>
+          <a class="btn sm" href="https://relief-wear.com/" target="_blank" rel="noopener">Shop Relief ↗</a>
+        </div>
+        <p class="fine-left">More partner deals coming soon.</p>
+      </div>
+      <div>
+        <div class="ex-grid"><div class="ex"><div class="frame" aria-hidden="true"><svg class="pic" viewBox="0 0 100 100"><use href="#p-brief"/></svg></div><h4>Briefs</h4><span class="was">Example price <s>€20.00</s></span><span class="now">€17.00</span><span class="save">You save €3.00</span></div><div class="ex"><div class="frame" aria-hidden="true"><svg class="pic" viewBox="0 0 100 100"><use href="#p-bikini"/></svg></div><h4>Bikini</h4><span class="was">Example price <s>€30.00</s></span><span class="now">€25.50</span><span class="save">You save €4.50</span></div><div class="ex"><div class="frame" aria-hidden="true"><svg class="pic" viewBox="0 0 100 100"><use href="#p-hi"/></svg></div><h4>High-waist</h4><span class="was">Example price <s>€45.00</s></span><span class="now">€38.25</span><span class="save">You save €6.75</span></div></div>
+        <p class="fine-left">Illustrative prices to show how 15% off works. Check relief-wear.com for real prices and styles.</p>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- WHAT TO EXPECT -->
-<section id="how" class="expect pat-grid">
+<section id="how" class="expect pat-grid" style="--o:40">
   <div class="wrap grid2">
     <div>
       <h2 class="display" data-i18n="how_h2">What to<br>expect</h2>
-      <p class="intro" data-i18n="how_intro">One box a month. Here's how it goes:</p>
-      <div class="rows">
-        <details name="expect">
-          <summary><b>01</b><span data-i18n="e1_t">Tell us what you're into</span><span class="ind" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 1v12M1 7h12"/></svg></span></summary>
-          <div class="more">
-            <p data-i18n="e1_p1">A minute and a few taps. Coffee or vermouth, kitchen or bathroom, sweet or savoury, and anything you can't have.</p>
-            <p data-i18n="e1_p2">We build your box from your answers, not from whatever's left in a warehouse.</p>
-          </div>
-        </details>
-        <details name="expect">
-          <summary><b>02</b><span data-i18n="e2_t">Your box turns up each month</span><span class="ind" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 1v12M1 7h12"/></svg></span></summary>
-          <div class="more">
-            <p data-i18n="e2_p1">Delivered in the first week of the month, or pick it up from the studio on Calle Alcolea and say hola.</p>
-            <p data-i18n="e2_p2">Every item comes with a card saying who made it, where to buy more and what it costs there. That's usually less than you'd expect.</p>
-          </div>
-        </details>
-        <details name="expect">
-          <summary><b>03</b><span data-i18n="e3_t">Keep the hits, swap the misses</span><span class="ind" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 1v12M1 7h12"/></svg></span></summary>
-          <div class="more">
-            <p data-i18n="e3_p1">Loved the olive oil? We'll point you to the stall that sells it by the litre, for less. Not your thing? Rate it in one tap and it won't come back.</p>
-            <p data-i18n="e3_p2">Skip a month or cancel whenever. No forms, no phone calls.</p>
-          </div>
-        </details>
-        <a class="row-link" href="tours.html"><b>04</b><span data-i18n="e4_t">Book a shopper tour and meet the makers<small>See the tour</small></span><span class="ind" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 7h12M8 2l5 5-5 5"/></svg></span></a>
-      </div>
+      <p class="intro">Pick a plan, then here's how it goes:</p>
+      <div class="rows"><details name="expect"><summary><b>01</b><span>Pick your plan and your products</span><span class="ind" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 1v12M1 7h12"/></svg></span></summary><div class="more"><p>Build your own box (€17 a month), take our pre-selected monthly set (€11.50), get a seasonal set every three months (€17), or try a kit once for €13.</p><p>Tell us what you can't use and we'll leave it out.</p></div></details><details name="expect"><summary><b>02</b><span>Your box is ready each month</span><span class="ind" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 1v12M1 7h12"/></svg></span></summary><div class="more"><p>Pick it up from the studio on Calle Alcolea, or have it shipped to you.</p><p>Every item comes with a card saying who made it, where to buy more and what it costs there. That's usually less than you'd expect.</p></div></details><details name="expect"><summary><b>03</b><span>Keep the hits, swap the misses</span><span class="ind" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 1v12M1 7h12"/></svg></span></summary><div class="more"><p>Loved the olive oil? We'll point you to the stall that sells it by the litre, for less. Not your thing? Rate it in one tap and it won't come back.</p><p>Skip a month or cancel whenever. No forms, no phone calls.</p></div></details><a class="row-link" href="tours.html"><b>04</b><span data-i18n="e4_t">Book a shopper tour and meet the makers<small>See the tour</small></span><span class="ind" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 7h12M8 2l5 5-5 5"/></svg></span></a></div>
     </div>
     <div class="frame" role="img" data-i18n-attr="aria-label:img_still" aria-label="Product still life"><div class="comp"><div class="sh " style="left:40%;bottom:12%;width:36%;height:68%;background:var(--s2);border-radius:400px 400px 10px 10px"></div><div class="sh " style="left:12%;bottom:12%;width:36%;height:40%;background:var(--s1);border-radius:18px"></div><div class="sh " style="right:6%;bottom:12%;width:15%;aspect-ratio:1;background:var(--s3);border-radius:50%"></div></div></div>
   </div>
 </section>
+</main>
 
 <!-- END / CONTACT -->
 <footer class="band">
@@ -158,7 +173,7 @@
     <div class="frame" role="img" data-i18n-attr="aria-label:img_stools" aria-label="Three stools"><div class="comp"><div class="sh " style="left:65%;bottom:6%;width:4%;height:48%;background:var(--s4);filter:brightness(.8);border-radius:4px"></div><div class="sh " style="left:77%;bottom:6%;width:4%;height:48%;background:var(--s4);filter:brightness(.8);border-radius:4px"></div><div class="sh " style="left:90%;bottom:6%;width:4%;height:48%;background:var(--s4);filter:brightness(.8);border-radius:4px"></div><div class="sh " style="left:62%;bottom:47%;width:35%;height:10%;background:var(--s4);filter:brightness(.88);border-radius:0 0 40px 40px"></div><div class="sh " style="left:62%;bottom:52%;width:35%;height:16%;background:var(--s4);border-radius:50%"></div><div class="sh " style="left:40%;bottom:6%;width:4%;height:48%;background:var(--s3);filter:brightness(.8);border-radius:4px"></div><div class="sh " style="left:52%;bottom:6%;width:4%;height:48%;background:var(--s3);filter:brightness(.8);border-radius:4px"></div><div class="sh " style="left:65%;bottom:6%;width:4%;height:48%;background:var(--s3);filter:brightness(.8);border-radius:4px"></div><div class="sh " style="left:37%;bottom:47%;width:35%;height:10%;background:var(--s3);filter:brightness(.88);border-radius:0 0 40px 40px"></div><div class="sh " style="left:37%;bottom:52%;width:35%;height:16%;background:var(--s3);border-radius:50%"></div><div class="sh " style="left:15%;bottom:6%;width:4%;height:48%;background:var(--s1);filter:brightness(.8);border-radius:4px"></div><div class="sh " style="left:27%;bottom:6%;width:4%;height:48%;background:var(--s1);filter:brightness(.8);border-radius:4px"></div><div class="sh " style="left:40%;bottom:6%;width:4%;height:48%;background:var(--s1);filter:brightness(.8);border-radius:4px"></div><div class="sh " style="left:12%;bottom:47%;width:35%;height:10%;background:var(--s1);filter:brightness(.88);border-radius:0 0 40px 40px"></div><div class="sh " style="left:12%;bottom:52%;width:35%;height:16%;background:var(--s1);border-radius:50%"></div></div></div>
     <div class="contact">
       <p class="reach" data-i18n="foot_reach">Reach out for any questions or suggestions.</p>
-      <p><b data-i18n="foot_studio">Local+ Studio</b><br>Calle Alcolea 50c<br>08014 Barcelona<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Calle+Alcolea+50c+Barcelona" target="_blank" rel="noopener" data-i18n="foot_dir">Get directions</a></p>
+      <p><b data-i18n="foot_studio">Local+ Studio</b><br>Calle Alcolea 50c<br>08014 Barcelona<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Calle+Alcolea+50c+Barcelona" target="_blank" rel="noopener" data-i18n="foot_dir">Get directions</a><br><a href="https://share.google/JGUPacoAhfTLqXsh6" target="_blank" rel="noopener">Pickup spot on Google</a></p>
       <p data-i18n="foot_contact">Tel: your number<br>Email: hello@yourdomain.com<br>Social: @yourhandle</p>
     </div>
     <h2 class="display huge" data-i18n="foot_huge">See you there!</h2>
