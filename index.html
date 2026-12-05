@@ -90,10 +90,11 @@
           <legend class="q">Pick up or shipped?</legend>
           <div class="ship">
             <label><input type="radio" name="delivery" value="pickup" required><span class="pc"><b>Pick it up</b><em>From the studio, Calle Alcolea 50c.</em></span></label>
-            <label><input type="radio" name="delivery" value="ship"><span class="pc"><b>Shipped to me</b><em>Sent to your door.</em></span></label>
+            <label><input type="radio" name="delivery" value="ship"><span class="pc"><b>Shipped to me</b><em>Sent to your door. We'll ask for your address.</em></span></label>
           </div>
           <div class="only-pickup"><a class="map-link" href="https://share.google/JGUPacoAhfTLqXsh6" target="_blank" rel="noopener">See the pickup spot on Google ↗</a></div>
           <div class="addr only-ship">
+            <p class="addr-h">Where should we ship it?</p>
             <label><span class="q">Full name</span><input class="input" type="text" name="ship_name" autocomplete="name" data-ship-req></label>
             <label><span class="q">Address</span><input class="input" type="text" name="ship_address" autocomplete="street-address" placeholder="Street, number, floor, door" data-ship-req></label>
             <div class="two-col">
@@ -101,6 +102,7 @@
               <label><span class="q">City</span><input class="input" type="text" name="ship_city" autocomplete="address-level2" data-ship-req></label>
             </div>
             <label><span class="q">Phone <small>(for the courier, optional)</small></span><input class="input" type="tel" name="ship_phone" autocomplete="tel"></label>
+            <label><span class="q">Delivery notes <small>(optional)</small></span><input class="input" type="text" name="ship_notes" placeholder="Doorbell, best time, leave with a neighbour"></label>
           </div>
         </fieldset>
         <p class="note">We choose the products for you. Tell us anything you can't use in the box below.</p>

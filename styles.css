@@ -368,3 +368,5 @@ form[data-delivery="ship"] .only-ship{display:flex;flex-direction:column;gap:18p
 form[data-delivery="pickup"] .only-pickup{display:block}
 .addr .q{font-size:16px;margin-bottom:6px}
 .addr .q small{display:inline;font-size:13px}
+.addr{padding:18px;border-radius:var(--ir);background:var(--tint)}
+.addr-h{font-weight:700;font-size:19px;color:var(--ink)}
