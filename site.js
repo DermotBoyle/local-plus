@@ -85,32 +85,15 @@
     }));
   });
 
-  // Plan chooser: price summary and which questions to show.
-  const eur = n => '€' + n.toFixed(2).replace('.00', '');
-  const PLANS = {
-    monthly: { name: 'Monthly set', price: 11.5, per: '/ month' },
-    kit:     { name: 'Kit',         price: 13,   per: 'one-time' },
-  };
+  // Plan chooser: shows the shipping address only when "Shipped" is picked.
   document.querySelectorAll('form[data-plan]').forEach(form => {
-    const summary = form.querySelector('[data-summary]');
-    const total = form.querySelector('[data-total]');
     const shipReq = form.querySelectorAll('[data-ship-req]');
     const val = n => { const c = form.querySelector(`input[name="${n}"]:checked`); return c ? c.value : ''; };
     function update() {
-      const plan = val('plan');
       const delivery = val('delivery');
-      form.dataset.plan = plan;
+      form.dataset.plan = val('plan');
       form.dataset.delivery = delivery;
       shipReq.forEach(i => (i.required = delivery === 'ship'));
-      if (!plan) { summary.textContent = 'Choose a plan to see your price.'; total.hidden = true; return; }
-      const P = PLANS[plan];
-      const withSub = plan === 'kit' && form.querySelector('input[name="kit_sub"]:checked');
-      const bits = [P.name];
-      if (withSub) bits.push('then monthly set');
-      if (delivery) bits.push({ pickup: 'pick up', ship: 'shipped' }[delivery]);
-      summary.textContent = bits.join(' · ');
-      total.hidden = false;
-      total.textContent = withSub ? `${eur(13)} now, then ${eur(11.5)} / month` : `${eur(P.price)} ${P.per}`;
     }
     form.addEventListener('change', update);
     form.addEventListener('reset', () => setTimeout(update));
