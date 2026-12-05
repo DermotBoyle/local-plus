@@ -296,6 +296,9 @@
   });
 
   function pickInitial() {
+    // A ?lang=es / ?lang=ca / ?lang=en link wins, and is remembered.
+    const fromUrl = new URLSearchParams(location.search).get('lang');
+    if (LANGS.some(l => l.code === fromUrl)) { store.set(fromUrl); return fromUrl; }
     const saved = store.get();
     if (LANGS.some(l => l.code === saved)) return saved;
     for (const l of navigator.languages || [navigator.language || 'en']) {

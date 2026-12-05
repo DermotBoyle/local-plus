@@ -10,6 +10,8 @@ section[id]{scroll-margin-top:var(--head)}
 .pat-grid{background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:44px 44px}
 .pat-dots{background-image:radial-gradient(var(--line) 2px,transparent 2.5px);background-size:26px 26px}
 .display{font-family:'Anton',Impact,'Arial Narrow',sans-serif;font-weight:400;text-transform:uppercase;line-height:.9;color:var(--accent);letter-spacing:.005em}
+/* Accented capitals (Í, À, É…) sit above the cap height; give them room in Spanish and Catalan */
+:root:not([lang="en"]) .display{line-height:1.06}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:inherit;font-weight:600;text-transform:uppercase;letter-spacing:.07em;background:var(--cta);color:var(--cta-ink);padding:18px 42px;border-radius:var(--btnr);border:var(--bw) solid var(--edge);font-size:17px;cursor:pointer;transition:transform .15s ease,filter .15s ease,box-shadow .15s ease;box-shadow:0 6px 0 rgba(27,27,27,.9)}
 .btn:hover{transform:translateY(-2px);filter:brightness(1.08);box-shadow:0 8px 0 rgba(27,27,27,.9)}
 .btn:active{transform:translateY(4px);box-shadow:0 2px 0 rgba(27,27,27,.9)}
@@ -63,6 +65,7 @@ section[id]{scroll-margin-top:var(--head)}
 .grid2{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(28px,5vw,72px);align-items:center}
 .rev .hero-copy{order:2}
 .hero h1{font-size:clamp(88px,13vw,200px)}
+.hero h1.h1-tours{font-size:clamp(68px,8.6vw,136px)}
 .lede{font-size:clamp(19px,1.9vw,25px);max-width:30ch;margin:30px 0 38px;line-height:1.45}
 .cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px}
 .micro{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:22px;font-size:15px;font-weight:500;opacity:.8}
@@ -212,4 +215,68 @@ form.sent .thanks{display:flex;animation:pop .4s cubic-bezier(.2,.8,.2,1)}
 @media(max-width:520px){
   .head-cta .btn.sm{display:none}
   .lang-btn{padding:0 12px}
+}
+
+/* Mobile: calmer type scale, shorter images */
+@media(max-width:860px){
+  body{font-size:16px}
+  .frame{border-radius:20px}
+  .hero{padding-bottom:48px}
+  .hero h1{font-size:clamp(56px,16vw,88px)}
+  .hero h1.h1-tours{font-size:clamp(46px,12.5vw,72px)}
+  .hero .frame{aspect-ratio:4/3}
+  .lede{font-size:17px;margin:18px 0 24px}
+  .btn{padding:15px 28px;font-size:15px}
+  .arrow-link{font-size:16px}
+  .micro{font-size:14px;margin-top:18px}
+  .facts{margin-top:20px;gap:8px}
+  .facts li{font-size:14px;padding:7px 13px}
+
+  .join,.expect,.route,.faq{padding:48px 0}
+  .cards{padding:32px 0}
+  .join h2{font-size:clamp(46px,13vw,68px)}
+  .join .sub{font-size:17px;margin:14px 0 20px}
+  .join .frame{aspect-ratio:16/9}
+  form,.fields{gap:24px}
+  .q{font-size:17px}
+  .q small{font-size:14px}
+  .scale span{height:52px;font-size:18px}
+  .checks span{padding:14px 16px}
+  .fine{font-size:13px;margin-top:-10px}
+  .thanks{min-height:340px;padding:36px 20px;gap:12px}
+  .thanks .check{width:60px;height:60px}
+  .thanks .check svg{width:30px;height:30px}
+  .thanks h3{font-size:clamp(42px,12vw,56px)}
+  .thanks p{font-size:17px}
+
+  .cards .head{margin-bottom:24px}
+  .cards h2{font-size:clamp(40px,11vw,52px)}
+  .cards .head p{font-size:17px}
+  .three{gap:28px}
+  .card .frame{aspect-ratio:4/3}
+  .card h3{font-size:20px;margin:14px 0 4px}
+  .card p{font-size:16px}
+  .keep div{padding:22px}
+  .keep h3{font-size:19px}
+  .keep p{font-size:16px}
+
+  .expect h2{font-size:clamp(50px,14vw,76px)}
+  .intro{font-size:18px;margin:16px 0 10px}
+  .rows summary,.rows .row-link{grid-template-columns:44px 1fr 36px;padding:18px 0;font-size:17px}
+  .ind{width:30px;height:30px}
+  .more{padding:0 0 20px 44px;font-size:16px}
+  .expect .frame{aspect-ratio:16/10}
+
+  .route h2{font-size:clamp(44px,12vw,64px);margin-bottom:24px}
+  .stops li{padding:20px 0}
+  .stops time{font-size:24px}
+  .stops h3{font-size:19px}
+  .stops p{font-size:16px}
+  .faq h2{font-size:clamp(44px,12vw,60px);margin-bottom:12px}
+
+  .band{padding:40px 0 24px}
+  .band .frame{aspect-ratio:16/10}
+  .contact{font-size:16px;padding:32px 0 16px}
+  .reach{font-size:19px}
+  .huge{font-size:clamp(42px,12vw,60px)}
 }
