@@ -360,3 +360,11 @@ form[data-plan="monthly"] .only-pre,form[data-plan="seasonal"] .only-pre,form[da
 .four.three{grid-template-columns:repeat(3,1fr)}
 @media(max-width:560px){.four.three{grid-template-columns:1fr}}
 @media(min-width:561px) and (max-width:1000px){.four.three{grid-template-columns:repeat(3,1fr)}}
+
+/* two plans, shipping address */
+.plans .badge.alt{background:var(--ink);color:var(--bg)}
+.only-ship,.only-pickup{display:none}
+form[data-delivery="ship"] .only-ship{display:flex;flex-direction:column;gap:18px;margin-top:16px}
+form[data-delivery="pickup"] .only-pickup{display:block}
+.addr .q{font-size:16px;margin-bottom:6px}
+.addr .q small{display:inline;font-size:13px}

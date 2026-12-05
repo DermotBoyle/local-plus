@@ -88,33 +88,29 @@
   // Plan chooser: price summary and which questions to show.
   const eur = n => '€' + n.toFixed(2).replace('.00', '');
   const PLANS = {
-    build:    { name: 'Build your own box', price: 17,   per: '/ month' },
-    monthly:  { name: 'Monthly set',        price: 11.5, per: '/ month' },
-    seasonal: { name: 'Seasonal set',       price: 17,   per: '/ every 3 months' },
-    kit:      { name: 'Kit',                price: 13,   per: 'one-time' },
+    monthly: { name: 'Monthly set', price: 11.5, per: '/ month' },
+    kit:     { name: 'Kit',         price: 13,   per: 'one-time' },
   };
   document.querySelectorAll('form[data-plan]').forEach(form => {
     const summary = form.querySelector('[data-summary]');
     const total = form.querySelector('[data-total]');
+    const shipReq = form.querySelectorAll('[data-ship-req]');
     const val = n => { const c = form.querySelector(`input[name="${n}"]:checked`); return c ? c.value : ''; };
     function update() {
       const plan = val('plan');
+      const delivery = val('delivery');
       form.dataset.plan = plan;
+      form.dataset.delivery = delivery;
+      shipReq.forEach(i => (i.required = delivery === 'ship'));
       if (!plan) { summary.textContent = 'Choose a plan to see your price.'; total.hidden = true; return; }
       const P = PLANS[plan];
-      const del = { pickup: 'pick up', ship: 'shipped' }[val('delivery')];
+      const withSub = plan === 'kit' && form.querySelector('input[name="kit_sub"]:checked');
       const bits = [P.name];
-      if (plan === 'build') {
-        const n = form.querySelectorAll('input[name="product"]:checked').length;
-        bits.push(n ? `${n} product${n > 1 ? 's' : ''}` : 'no products yet');
-      }
-      if (plan === 'kit' && form.querySelector('input[name="kit_sub"]:checked')) bits.push('then monthly set');
-      if (del) bits.push(del);
+      if (withSub) bits.push('then monthly set');
+      if (delivery) bits.push({ pickup: 'pick up', ship: 'shipped' }[delivery]);
       summary.textContent = bits.join(' · ');
       total.hidden = false;
-      total.textContent = (plan === 'kit' && form.querySelector('input[name="kit_sub"]:checked'))
-        ? `${eur(13)} now, then ${eur(11.5)} / month`
-        : `${eur(P.price)} ${P.per}`.replace(' one-time', ' one-time');
+      total.textContent = withSub ? `${eur(13)} now, then ${eur(11.5)} / month` : `${eur(P.price)} ${P.per}`;
     }
     form.addEventListener('change', update);
     form.addEventListener('reset', () => setTimeout(update));
