@@ -27,7 +27,7 @@
       `<h5>${title}</h5><div class="row">${list.map(([v, n]) => `<button type="button" data-${key}="${v}" aria-pressed="${v === cur}">${n}</button>`).join('')}</div>`;
     d.innerHTML = '<summary>Preview options</summary><div class="box">' +
       (tools.includes('theme') ? group('Colour scheme', THEMES, theme, 'theme') : '') +
-      (tools.includes('layout') ? group("This month's box", LAYOUTS, layout, 'layout') : '') +
+      (tools.includes('layout') ? group('Kit section', LAYOUTS, layout, 'layout') : '') +
       '<p class="hint">Review tool only. Remove preview.js when you have decided.</p><button type="button" class="close">Close</button></div>';
     document.body.appendChild(d);
     d.addEventListener('click', e => {

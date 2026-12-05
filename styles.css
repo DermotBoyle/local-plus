@@ -352,3 +352,11 @@ form[data-plan="monthly"] .only-pre,form[data-plan="seasonal"] .only-pre,form[da
   .head-cta .btn.sm{display:none}
   .lang-btn{padding:0 12px}
 }
+
+/* photos */
+.frame.photo{background:var(--tint-solid)}
+.frame.photo::after{display:none}
+.frame.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.four.three{grid-template-columns:repeat(3,1fr)}
+@media(max-width:560px){.four.three{grid-template-columns:1fr}}
+@media(min-width:561px) and (max-width:1000px){.four.three{grid-template-columns:repeat(3,1fr)}}
