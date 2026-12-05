@@ -370,3 +370,7 @@ form[data-delivery="pickup"] .only-pickup{display:block}
 .addr .q small{display:inline;font-size:13px}
 .addr{padding:18px;border-radius:var(--ir);background:var(--tint)}
 .addr-h{font-weight:700;font-size:19px;color:var(--ink)}
+
+/* address area also opens without JavaScript */
+form:has(input[name="delivery"][value="ship"]:checked) .only-ship{display:flex;flex-direction:column;gap:18px;margin-top:16px}
+form:has(input[name="delivery"][value="pickup"]:checked) .only-pickup{display:block}
