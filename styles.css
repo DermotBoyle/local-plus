@@ -348,6 +348,7 @@ form[data-plan="monthly"] .only-pre,form[data-plan="seasonal"] .only-pre,form[da
   .stops li{grid-template-columns:1fr;gap:8px}
   .two-col{grid-template-columns:1fr}
 }
+@media(max-width:860px){.hero{padding-top:clamp(36px,10vw,64px)}}
 @media(max-width:520px){
   .head-cta .btn.sm{display:none}
   .lang-btn{padding:0 12px}

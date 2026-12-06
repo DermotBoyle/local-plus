@@ -69,9 +69,11 @@
       // Order forms hand off to Stripe's hosted checkout (Payment Links).
       if (form.hasAttribute('data-checkout')) {
         const plan = (form.querySelector('input[name="plan"]:checked') || {}).value;
-        const link = plan === 'kit' ? form.dataset.linkKit : form.dataset.linkMonthly;
-        if (!link) return;
         const delivery = (form.querySelector('input[name="delivery"]:checked') || {}).value || 'unspecified';
+        // One Stripe link per plan and delivery choice: the shipped ones ask for an address, the pick-up ones don't.
+        const d = form.dataset, ship = delivery === 'ship';
+        const link = plan === 'kit' ? (ship ? d.linkKitShip : d.linkKitPickup) : (ship ? d.linkMonthlyShip : d.linkMonthlyPickup);
+        if (!link) return;
         const sub = plan === 'kit' && form.querySelector('input[name="kit_sub"]:checked') ? '-then-monthly' : '';
         const url = new URL(link);
         const email = (form.querySelector('input[name="email"]') || {}).value;
